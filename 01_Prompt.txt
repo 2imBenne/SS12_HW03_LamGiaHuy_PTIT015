@@ -1,0 +1,14 @@
+Đóng vai một Senior Backend Developer, hãy viết mã nguồn Java (Spring Boot) cho API "Đăng ký mở tài khoản cơ bản".
+
+Yêu cầu nghiệp vụ:
+- Input (Request): fullName, phone, email, citizenId (Số CCCD).
+- Output (Response): accountId, accountNumber, status (PENDING/ACTIVE).
+
+Yêu cầu kỹ thuật:
+1. Xây dựng cấu trúc dự án theo chuẩn MVC gồm các lớp: Entity, DTO (Request/Response), Repository, Service (Interface & Impl), Controller.
+2. Viết JavaDoc giải thích các class/method và thêm comment tiếng Việt giải thích các đoạn logic xử lý.
+3. Áp dụng Data Validation đầy đủ:
+   - Các trường không được để trống (@NotBlank, @NotNull)
+   - Email đúng định dạng (@Email)
+   - citizenId phải chứa chính xác 12 chữ số (Custom validation hoặc Regex @Pattern).
+4. Sinh thêm một sơ đồ kiến trúc hệ thống (Architecture Diagram) dạng Mermaid mô tả luồng dữ liệu từ Client -> Controller -> Service -> Database.
